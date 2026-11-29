@@ -3,7 +3,7 @@
 <!-- oeis-status:begin -->
 **OEIS status: not submitted; no A-number yet** (lab registry, 29 Nov 2026).
 
-- A______, maximum number of pairwise disjoint Costas arrays of order n: **candidate** (2026-11-29: literature search (LITERATURE-SEARCH.md): partly-known; our graph has the published edge counts of Frank and Dinitz's Table 3.1). Certificate: partial.
+- A______, maximum number of pairwise disjoint Costas arrays of order n: **verified** (2026-11-29: D(13) <= 11 confirmed by a second complete search: the ChatGPT agent's own program, run from scratch at the lab's server, 1616 of 1616 roots, no family of 12, 29,305,257,116 nodes; the guide's checks of the catalogue, the roots and the log; certificate complete (30 Nov 2026)). Certificate: complete.
 
 Rules and the full registry: [athanor-oeis](https://github.com/iwasborninbali/athanor-oeis/blob/main/REGISTRY.md).
 <!-- oeis-status:end -->
