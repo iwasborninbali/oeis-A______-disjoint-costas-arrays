@@ -1,0 +1,5 @@
+arrays 12828; closed under the eight symmetries; least of their orbit: 1616
+DONE lines 1616, distinct 1616; equal to the orbit-least indices: True
+sum of the nodes of the DONE lines: 29305257116
+FOUND lines: 0 INTERRUPTED lines: 0
+SUMMARY n=13 k=12 status=EXHAUSTED completed_roots=1616 total_roots=1616 reused=0 started=1616 nodes_this_run=29305257116 wall_seconds=62802.2

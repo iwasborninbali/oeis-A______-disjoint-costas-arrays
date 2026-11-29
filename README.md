@@ -30,17 +30,17 @@ For n ≥ 1, D(n) is the maximum size of a family of pairwise cell-disjoint Cost
 | 12 | 12 |
 | 13 | 11 |
 
-The values through 12 were already published; D(13)=11 is the lab's reported result, with its upper-bound replay pending here. `data/terms.txt` is in b-file format.
+The values through 12 were already published, and so was 11 ≤ D(13) ≤ 12. What the lab adds is D(13) ≤ 11, hence D(13) = 11: the pattern of the odd orders (n − 1 at 3, 5, 7, 9, 11) breaks at 13. `data/terms.txt` is in b-file format.
 
 ## How it was obtained
 
 For each order, form a graph whose vertices are all Costas permutations and join disjoint pairs; a maximum packing is a maximum clique. The lab search used a symmetry-reduced clique search and a proof trace for the exclusion of 12 at order 13, plus a direct 11-array witness. Frank and Dinitz had previously reported 11 ≤ D(13) ≤ 12.
 
-Two separate programs enumerate and solve orders 1–8 afresh. The earlier source report `speed.md` correctly called the exclusion conditional on the supplied catalogue at that stage; a later separate program enumerated every order-13 permutation and matched the catalogue. The full exclusion has one independent trace audit, not a second complete independent search.
+Two separate programs enumerate and solve orders 1–8 afresh. The earlier source report `speed.md` correctly called the exclusion conditional on the supplied catalogue at that stage; a later separate program enumerated every order-13 permutation and matched the catalogue. Since 30 Nov 2026 the full exclusion also has a second complete search, by a program a ChatGPT agent wrote from the definition, run from scratch on the lab's server: all 1,616 roots, no family of 12, 29,305,257,116 nodes (`verification/chatgpt/2026-11-13-costas-d13/home-run-2026-11-29/`).
 
 ## Verification
 
-Independent checks rerun here cover orders 1–12 and the order-13 11-packing and catalogue completeness. The order-13 no-12 trace audit is reported from the source, not replayed here; its symmetry reduction also awaits the source-requested adversarial review. The certificate verdict is partial; see CERTIFICATE.md.
+Independent checks rerun here cover orders 1–12, the order-13 family of 11, the completeness of the catalogue, and, since 30 Nov 2026, the whole order-13 exclusion by a second program. The first producer's trace is reported from the source and was not replayed. The symmetry reduction is written out and checked in CERTIFICATE.md ("Why 1,616 roots are enough"; the guide's `check_roots.py`). The certificate's verdict is complete.
 
 ## Prior art and credit
 

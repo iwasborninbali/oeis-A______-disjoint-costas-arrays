@@ -1,0 +1,29 @@
+SUMMARY n=3 k=3 status=EXHAUSTED completed_roots=1 total_roots=1 reused=0 started=1 nodes_this_run=1 wall_seconds=0.0061666
+SUMMARY n=5 k=5 status=EXHAUSTED completed_roots=6 total_roots=6 reused=0 started=6 nodes_this_run=11 wall_seconds=0.00722311
+SUMMARY n=7 k=7 status=EXHAUSTED completed_roots=30 total_roots=30 reused=0 started=30 nodes_this_run=224 wall_seconds=0.012889
+SUMMARY n=9 k=9 status=EXHAUSTED completed_roots=100 total_roots=100 reused=0 started=100 nodes_this_run=9818 wall_seconds=0.026573
+SUMMARY n=11 k=11 status=EXHAUSTED completed_roots=555 total_roots=555 reused=0 started=555 nodes_this_run=11955997 wall_seconds=11.5857
+FOUND order=3 k=2 root=0 nodes=1 
+SUMMARY n=3 k=2 status=FOUND completed_roots=0 total_roots=1 reused=0 started=1 nodes_this_run=1 wall_seconds=0.00744528
+FOUND order=5 k=4 root=2 nodes=3 
+SUMMARY n=5 k=4 status=FOUND completed_roots=0 total_roots=6 reused=0 started=1 nodes_this_run=3 wall_seconds=0.00400595
+FOUND order=7 k=6 root=39 nodes=19 
+SUMMARY n=7 k=6 status=FOUND completed_roots=1 total_roots=30 reused=0 started=3 nodes_this_run=22 wall_seconds=0.00473407
+FOUND order=9 k=8 root=84 nodes=151 
+SUMMARY n=9 k=8 status=FOUND completed_roots=47 total_roots=100 reused=0 started=51 nodes_this_run=7661 wall_seconds=0.016841
+FOUND order=11 k=10 root=298 nodes=39822 
+SUMMARY n=11 k=10 status=FOUND completed_roots=394 total_roots=555 reused=0 started=399 nodes_this_run=23368900 wall_seconds=20.142
+FOUND order=8 k=8 root=29 nodes=102 
+SUMMARY n=8 k=8 status=FOUND completed_roots=34 total_roots=60 reused=0 started=35 nodes_this_run=136 wall_seconds=0.00913074
+FOUND order=10 k=10 root=96 nodes=585 
+SUMMARY n=10 k=10 status=FOUND completed_roots=209 total_roots=277 reused=0 started=214 nodes_this_run=4450 wall_seconds=0.0771982
+FOUND order=12 k=12 root=206 nodes=473 
+SUMMARY n=12 k=12 status=FOUND completed_roots=829 total_roots=990 reused=0 started=834 nodes_this_run=111916646 wall_seconds=94.1025
+FOUND order=4 k=4 root=1 nodes=3 
+SUMMARY n=4 k=4 status=FOUND completed_roots=0 total_roots=2 reused=0 started=1 nodes_this_run=3 wall_seconds=0.00168375
+FOUND order=6 k=6 root=18 nodes=5 
+SUMMARY n=6 k=6 status=FOUND completed_roots=5 total_roots=17 reused=0 started=6 nodes_this_run=10 wall_seconds=0.00900761
+FOUND order=2 k=2 root=0 nodes=1 
+SUMMARY n=2 k=2 status=FOUND completed_roots=0 total_roots=1 reused=0 started=1 nodes_this_run=1 wall_seconds=0.00480517
+FOUND order=13 k=11 root=2036 nodes=1827218 
+SUMMARY n=13 k=11 status=FOUND completed_roots=361 total_roots=1616 reused=0 started=366 nodes_this_run=130188216 wall_seconds=310.809
