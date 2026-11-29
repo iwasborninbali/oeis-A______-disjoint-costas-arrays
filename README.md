@@ -3,7 +3,7 @@
 <!-- oeis-status:begin -->
 **OEIS status: not submitted; no A-number yet** (lab registry, 29 Nov 2026).
 
-- A______, maximum number of pairwise disjoint Costas arrays of order n: **candidate** (2026-11-13: repository built (core c1)). Certificate: partial.
+- A______, maximum number of pairwise disjoint Costas arrays of order n: **candidate** (2026-11-29: the agent's program reviewed by the guide and started at the lab's server for the full order-13 exclusion). Certificate: partial.
 
 Rules and the full registry: [athanor-oeis](https://github.com/iwasborninbali/athanor-oeis/blob/main/REGISTRY.md).
 <!-- oeis-status:end -->
