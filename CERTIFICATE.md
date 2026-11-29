@@ -50,10 +50,13 @@ arrays for orders 9, 11, 13 respectively. Five witnesses passed. No-9 and no-11 
 29 Nov 2026, the lab's server (6 cores, 12 GB, Ubuntu 24.04, g++ 13.3.0), folder `~/research/costas-agent-run`:
 
 ```sh
-g++ -O3 -std=c++17 -pthread exact.cpp -o exact        # the file of the agent's branch, sha256 2d9bb938...c7fa2
-g++ -O3 -std=c++17 enumerate.cpp -o enumerate && ./enumerate ...   # catalogues/costas1..13.bin; 12,828 arrays at order 13
-./exact 13 12 10000000 5                               # 12 arrays at order 13, five threads, no effective time cap
+g++ -std=c++20 -O3 -march=native enumerate.cpp -o enumerate     # the agent's build lines (its REPORT.md), unchanged
+g++ -std=c++20 -O3 -march=native -fopenmp exact.cpp -o exact    # exact.cpp: the file of the agent's branch, sha256 2d9bb938...c7fa2
+./exact 13 12 10000000 5                                        # 12 arrays at order 13, five threads, no effective time cap
 ```
+
+The catalogues `costas1.bin` to `costas13.bin` were written by `enumerate` (its output: `enumerate.log` in the run's
+folder; 12,828 arrays at order 13).
 
 Started 2026-11-29 01:46:57 UTC, ended 19:13:39 UTC. The last line of `verification/chatgpt/2026-11-13-costas-d13/home-run-2026-11-29/n13k12.log`:
 `SUMMARY n=13 k=12 status=EXHAUSTED completed_roots=1616 total_roots=1616 reused=0 started=1616
