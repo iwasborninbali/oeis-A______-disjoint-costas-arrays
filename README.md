@@ -1,7 +1,7 @@
 # OEIS candidate (no A-number yet): maximum disjoint Costas arrays
 
 <!-- oeis-status:begin -->
-**OEIS status: not submitted; no A-number yet** (lab registry, 3 Dec 2026).
+**OEIS status: not submitted; no A-number yet** (lab registry, 4 Dec 2026).
 
 - A______, maximum number of pairwise disjoint Costas arrays of order n: **verified** (2026-11-29: D(13) <= 11 confirmed by a second complete search: the ChatGPT agent's own program, run from scratch at the lab's server, 1616 of 1616 roots, no family of 12, 29,305,257,116 nodes; the guide's checks of the catalogue, the roots and the log; certificate complete (30 Nov 2026)). Certificate: complete.
 
